@@ -5,6 +5,9 @@
 			"referenceName": "ls_destino_dw",
 			"type": "LinkedServiceReference"
 		},
+		"folder": {
+			"name": "Silver"
+		},
 		"annotations": [],
 		"type": "AzureSqlTable",
 		"schema": [

@@ -6,7 +6,7 @@
 			"type": "LinkedServiceReference"
 		},
 		"folder": {
-			"name": "SEGIP"
+			"name": "Bronze/SEGIP"
 		},
 		"annotations": [],
 		"type": "DelimitedText",

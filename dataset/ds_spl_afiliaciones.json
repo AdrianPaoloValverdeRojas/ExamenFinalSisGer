@@ -6,7 +6,7 @@
 			"type": "LinkedServiceReference"
 		},
 		"folder": {
-			"name": "SPL"
+			"name": "Bronze/SPL"
 		},
 		"annotations": [],
 		"type": "DelimitedText",
